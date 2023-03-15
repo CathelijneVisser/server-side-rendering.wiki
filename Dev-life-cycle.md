@@ -27,8 +27,25 @@ Ik liep op een gegeven moment vast en toen heb ik deze breakdown samen met Joost
 
 ## Bouwen
 
-Ik ben begonnen met een package maken, en een views en public folder maken. Ik heb d
+Ik ben begonnen met een package maken, en een views en public folder maken. Ik heb de data naar de juiste HTML bestanden gestuurd en een header, nav en footer gemaakt. 
+
+Ik heb de data voor de overzichts pagina uit de api getrokken en neergezet. Ik kwam er toen achter dat ik met onze api geen detail pagina kan maken en dat ik in ons ontwerp niet goed weet waar ik de detail pagina moet neerzetten. 
+
+## Analyseren 
+
+Na aan het project gewerkt te hebben kwamen er toch nog ontduidelijkheden te boven, de opdrachtgever is weer langsgekomen om feedback te geven en toen hebben we ook de vragen gesteld. 
+
+De vragen zijn:
+
+-Waar verwijzen de andere opties in de navigatie heen? Komt dit in plaats van de smartzones, in plaats van de kaart, komt er een pop-up of is het een nieuwe pagina?	
+-Waar verwijzen de ‘boek nu’ en ‘boek later’ knop naartoe? Komt er een pop-up of is het een nieuwe pagina? Is dit dezelfde als de ‘book’ knop in de navigatie?	
+-Waar vind je meer informatie over een smartzone (als je er bijvoorbeeld op klikt)? Is dit een pop-up, een uitklap idee of een aparte detailpagina?	
+-Hoe worden de favorieten weergegeven? Bovenaan of staan deze nog op hun oorspronkelijke positie?
+
 
 ## Integreren
 
+Ik heb via cyclic mijn site live gezet.
+
 ## testen
+
