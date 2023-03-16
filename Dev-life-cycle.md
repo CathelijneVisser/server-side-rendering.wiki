@@ -33,7 +33,7 @@ Ik ben begonnen met een package maken, en een views en public folder maken. Ik h
 
 Ik heb de data voor de overzichts pagina uit de api getrokken en neergezet. Ik kwam er toen achter dat ik met onze api geen detail pagina kan maken en dat ik in ons ontwerp niet goed weet waar ik de detail pagina moet neerzetten. 
 
-Ik heb een if statment gebrouwd om te kijken of een smartzone vrij is en dan verander ik daarmeen de kleuren van de knop.
+Ik heb een if statment gebouwd om te kijken of een smartzone vrij is en dan verander ik daarmee de kleuren van de knop. Dat doe ik door een css variable aan te maken en die met de knop mee te geven. 
 
 ```js
 <% if (smartzone.reservation ==null) { %>
