@@ -60,7 +60,7 @@ De vragen zijn:
 
 Ik heb via cyclic mijn site live gezet, en gekoppeld aan mijn github.
 
-## testen
+## Testen
 Ik heb op de vrijdag een code revieuw gedaan, daar wat issues over aangemaakt. De grote issues waren indenting voor overzichtelijkheid en het feit dat ik buttons in een a en een button te zetten.
 
 Ik heb ook een lighthouse check gedaan, daar is een 95% uitgekomen. De problemen zitten in een niet hoog genoeg contrast. 
