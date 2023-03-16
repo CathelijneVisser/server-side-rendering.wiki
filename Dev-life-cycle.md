@@ -23,7 +23,7 @@ In dit miro bord hebben we gesamelijk met de opdrachtgever een design gemaakt, e
 
 Dit zijn de ontwerpen die we met de opdrachtgever hebben gemaakt. Ik heb deze als uitgangspunt gebruikt en ben dit gaan bouwen.
 
-<img breakdown>
+<img src="https://user-images.githubusercontent.com/112855711/225568930-acdbc245-5470-4a79-a3e4-732934087e41.jpg">
 
 Ik liep op een gegeven moment vast en toen heb ik deze breakdown samen met Joost en Celine gemaakt om meer duidelijk over de HTML structuur te krijgen.
 
