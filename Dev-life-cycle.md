@@ -35,12 +35,14 @@ Ik heb de data voor de overzichts pagina uit de api getrokken en neergezet. Ik k
 
 Ik heb een if statment gebrouwd om te kijken of een smartzone vrij is en dan verander ik daarmeen de kleuren van de knop.
 
-<code><% if (smartzone.reservation ==null) { %>
+```js
+<% if (smartzone.reservation ==null) { %>
                            <button class="book-now" style="--reserved-bg: #f6f6fc; --reserved-c: #6a6b7b;">Book now</button>
                     <% } else { %>
                         <button class="book-now">Book now</button>
                     <% } %>
-                    <button>Book later</button></code>
+                    <button>Book later</button>
+```
 
 ## Analyseren 
 
