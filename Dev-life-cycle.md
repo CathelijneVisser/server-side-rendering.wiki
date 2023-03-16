@@ -11,13 +11,15 @@ De user-stories zijn:
 
 Ik heb hier mijn debriefing staan: https://github.com/CathelijneVisser/server-side-rendering/wiki/Debriefing
 
-<img miro bord>
+<img src="https://user-images.githubusercontent.com/112855711/225567897-29be0f6e-f6e9-4528-87b3-046e5b66c4c5.png">
 
 In dit miro bord hebben we gesamelijk met de opdrachtgever een design gemaakt, en we hebben gekeken naar welke functies we willen.
 
 ## Ontwerpen
 
-<img miro>
+<img src="https://user-images.githubusercontent.com/112855711/225567904-d98541fa-baa5-4e88-8d7a-cc6117225c86.png">
+
+<img src="https://user-images.githubusercontent.com/112855711/225567910-d2efd6a2-f34d-46fc-ae18-66df502c6827.png">
 
 Dit zijn de ontwerpen die we met de opdrachtgever hebben gemaakt. Ik heb deze als uitgangspunt gebruikt en ben dit gaan bouwen.
 
