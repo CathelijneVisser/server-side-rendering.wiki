@@ -9,7 +9,7 @@ De user-stories zijn:
 -Als vervoerder wil ik, onderweg vanuit mijn voertuig, meer ingormatie over een smartzone kunnen bekijken, zodat ik kan zien of de zone geschikt is om mijn goederen te laden en/of lossen.
 -Als vervoerder wil ik gegevens van een smart zone kunnen zoeken en gilteren, zodat ik makkelijker achter informatie kom.
 
-Ik heb hier mijn debriefing staan: https://github.com/CathelijneVisser/server-side-rendering/wiki/Debriefing
+Ik heb hier mijn debriefing staan: [Debriefing](https://github.com/CathelijneVisser/server-side-rendering/wiki/Debriefing)
 
 <img src="https://user-images.githubusercontent.com/112855711/225567897-29be0f6e-f6e9-4528-87b3-046e5b66c4c5.png">
 
