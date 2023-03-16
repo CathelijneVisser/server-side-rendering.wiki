@@ -33,6 +33,15 @@ Ik ben begonnen met een package maken, en een views en public folder maken. Ik h
 
 Ik heb de data voor de overzichts pagina uit de api getrokken en neergezet. Ik kwam er toen achter dat ik met onze api geen detail pagina kan maken en dat ik in ons ontwerp niet goed weet waar ik de detail pagina moet neerzetten. 
 
+Ik heb een if statment gebrouwd om te kijken of een smartzone vrij is en dan verander ik daarmeen de kleuren van de knop.
+
+<code><% if (smartzone.reservation ==null) { %>
+                           <button class="book-now" style="--reserved-bg: #f6f6fc; --reserved-c: #6a6b7b;">Book now</button>
+                    <% } else { %>
+                        <button class="book-now">Book now</button>
+                    <% } %>
+                    <button>Book later</button></code>
+
 ## Analyseren 
 
 Na aan het project gewerkt te hebben kwamen er toch nog ontduidelijkheden te boven, de opdrachtgever is weer langsgekomen om feedback te geven en toen hebben we ook de vragen gesteld. 
