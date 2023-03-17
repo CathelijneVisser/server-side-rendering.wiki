@@ -31,7 +31,19 @@ Ik liep op een gegeven moment vast en toen heb ik deze breakdown samen met Joost
 
 Ik ben begonnen met een package maken, en een views en public folder maken. Ik heb de data naar de juiste HTML bestanden gestuurd en een header, nav en footer gemaakt. 
 
-Ik heb de data voor de overzichts pagina uit de api getrokken en neergezet. Ik kwam er toen achter dat ik met onze api geen detail pagina kan maken en dat ik in ons ontwerp niet goed weet waar ik de detail pagina moet neerzetten. 
+Ik heb de data die de overzichtspagina nodig heeft uit de api doorgestuurd naar de pagina zodat ik het daar kan gebruiken. 
+
+```js
+app.get('/', (request, response) => {
+    let urlSmartzones = url + "/smartzones" 
+
+  fetchJson(urlSmartzones).then((data) => {
+    response.render('index', data)
+  })
+})
+```
+
+Ik kwam er toen achter dat ik met onze api geen detail pagina kan maken en dat ik in ons ontwerp niet goed weet waar ik de detail pagina moet neerzetten. Donderdag 16-3 hebben we de nieuwe api gekregen waar dit wel mogelijk is dit was alleen aan de late kant om nog een pagina ermee te bouwen dus hier ga ik volgende sprint aan werken.
 
 Ik heb een if statment gebouwd om te kijken of een smartzone vrij is en dan verander ik daarmee de kleuren van de knop. Dat doe ik door een css variable aan te maken en die met de knop mee te geven. 
 
@@ -55,6 +67,8 @@ De vragen zijn:
 -Waar vind je meer informatie over een smartzone (als je er bijvoorbeeld op klikt)? Is dit een pop-up, een uitklap idee of een aparte detailpagina?	
 -Hoe worden de favorieten weergegeven? Bovenaan of staan deze nog op hun oorspronkelijke positie?
 
+We hebben samen met de opdrachtgever gezeten en de vragen zijn beantwoord. De antwoorden zijn in dit bestandje gedocumenteerd.
+[Vragen en Antwoorden](https://icthva.sharepoint.com/:w:/r/sites/FDMCI_EDU_CMD_FDND_2223/_layouts/15/doc2.aspx?action=edit&sourcedoc=%7Bcf00cd32-fee2-4687-9bb6-72962798b2be%7D&wdOrigin=TEAMS-ELECTRON.teams.chiclet&wdExp=TEAMS-CONTROL&web=1)
 
 ## Integreren
 
