@@ -63,8 +63,11 @@ Na aan het project gewerkt te hebben kwamen er toch nog ontduidelijkheden te bov
 De vragen zijn:
 
 -Waar verwijzen de andere opties in de navigatie heen? Komt dit in plaats van de smartzones, in plaats van de kaart, komt er een pop-up of is het een nieuwe pagina?	
+
 -Waar verwijzen de ‘boek nu’ en ‘boek later’ knop naartoe? Komt er een pop-up of is het een nieuwe pagina? Is dit dezelfde als de ‘book’ knop in de navigatie?	
+
 -Waar vind je meer informatie over een smartzone (als je er bijvoorbeeld op klikt)? Is dit een pop-up, een uitklap idee of een aparte detailpagina?	
+
 -Hoe worden de favorieten weergegeven? Bovenaan of staan deze nog op hun oorspronkelijke positie?
 
 We hebben samen met de opdrachtgever gezeten en de vragen zijn beantwoord. De antwoorden zijn in dit bestandje gedocumenteerd.
