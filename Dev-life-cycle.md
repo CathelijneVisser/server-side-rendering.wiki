@@ -70,7 +70,7 @@ De vragen zijn:
 
 -Hoe worden de favorieten weergegeven? Bovenaan of staan deze nog op hun oorspronkelijke positie?
 
-We hebben samen met de opdrachtgever gezeten en de vragen zijn beantwoord. De antwoorden zijn in dit bestandje gedocumenteerd.
+We hebben samen met de opdrachtgever gezeten en de vragen zijn beantwoord. De antwoorden zijn in dit bestand gedocumenteerd.
 [Vragen en Antwoorden](https://icthva.sharepoint.com/:w:/r/sites/FDMCI_EDU_CMD_FDND_2223/_layouts/15/doc2.aspx?action=edit&sourcedoc=%7Bcf00cd32-fee2-4687-9bb6-72962798b2be%7D&wdOrigin=TEAMS-ELECTRON.teams.chiclet&wdExp=TEAMS-CONTROL&web=1)
 
 ## Integreren
